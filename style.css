@@ -1,0 +1,294 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header-main {
+    background-image: url("image/2.jpg_2.jpeg");
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+    background-size: cover;
+    width: 100%;
+    height: 100vh;
+
+}
+
+.header-section {
+    background-color: #242424;
+    padding: 10px;
+}
+
+.header-section a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+}
+
+.header-section .top-left a {
+    display: inline-flex;
+    flex-direction: row;
+    color: #ffffff;
+    width: 10%;
+    float: right;
+}
+
+.top-left a {
+    display: flex;
+    justify-content: center;
+    background-color: #9cd215;
+    position: relative;
+    bottom: 20px;
+    padding-left: 0;
+    padding: 5px;
+    box-sizing: border-box;
+    border-radius: 5px;
+}
+
+.top-left a:hover {
+    background-color: #84994F;
+}
+
+.bottom-section {
+    font-size: small;
+}
+
+.fa-envelope {
+    color: #ffffff;
+    margin-left: 25px;
+}
+
+.bottom-section a {
+    color: white;
+    text-decoration: none;
+}
+
+.bottom-section a:hover {
+    color: rgb(192, 126, 75);
+    text-decoration: none;
+}
+
+.fa-phone {
+    width: 40px;
+    color: #ffffff;
+}
+
+p {
+    color: #ffffff;
+    display: inline;
+}
+
+.bottom-section {
+    padding: 20px;
+    display: inline-flex;
+}
+
+.bottom-section-left {
+    display: inline-flex;
+    flex-direction: row;
+    color: #ffffff;
+    width: 20%;
+    float: right;
+}
+
+.bottom-section-left i {
+    display: inline-flex;
+    padding: 20px;
+}
+
+body hr {
+    width: 100%;
+}
+
+.middle section>img {
+    display: inline;
+    padding-left: 20px;
+    margin-top: 20px;
+    padding-right: 10px;
+}
+
+.middle section nav ul {
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    float: right;
+    margin-right: 40px;
+}
+
+.middle section nav ul a {
+    text-decoration: none;
+    color: #ffffff;
+    list-style-type: none;
+    list-style-type: none;
+    display: inline-flex;
+    padding: 23px;
+    position: relative;
+    right: 20px;
+    bottom: 60px;
+}
+
+.fa-magnifying-glass {
+    color: #ffffff;
+}
+
+.paragraph-section h2,
+h3,
+p,
+a {
+    color: #ffffff;
+}
+
+.paragraph-section h3 > bold,
+h2 >bold {
+    color: #df9f08;
+}
+
+.paragraph-section {
+    display: inline-block;
+    position: relative;
+    margin: 25px;
+    bottom: 20px;
+}
+
+.paragraph-section .paragraph2 {
+    display: inline-block;
+    width: 100%;
+    font-size: 2.8rem;
+    padding-right: 80px;
+}
+
+.paragraph-section .paragraph1 {
+    display: inline-block;
+    width: 100%;
+    font-size: 1.6rem;
+    padding-right: 80px;
+}
+
+.paragraph-section .paragraph3 {
+    display: inline-block;
+    width: 100%;
+    font-size: 1.2rem;
+    position: relative;
+}
+
+.paragraph-section .paragraph4 {
+    text-decoration: none;
+    display: inline-block;
+    position: relative;
+    top: 50px;
+    left: 5%;
+}
+
+.paragraph-section .paragraph4 a {
+    text-decoration: none;
+    background-color: rgb(232, 163, 78);
+    padding: 20px 20px 20px;
+    border-radius: 50px;
+}
+
+.paragraph-section .paragraph4 a:hover {
+    background-color: #ffffff;
+    color: #242424;
+}
+
+.text-section {
+    display: block;
+    margin: 130px;
+    padding: 20px;
+  
+
+}
+
+.text-section .text1 h3 {
+font-size:40px;
+ color: #242424;
+ display: flex;
+ position: relative;
+ margin-left: 40%;
+ margin-bottom: 12px;
+
+
+}
+
+.text-section .text2 p {
+ color: #242424;
+ font-size:20px;
+ color: #242424;
+ display: flex;
+ line-height: 1.5rem;
+margin-left: 60px;
+}
+
+
+.text2 #down {
+    margin-left: 17%;
+}
+
+.text2 #down img{
+    display: flex;
+    margin: 30px;
+    margin-left: 38%;
+}
+
+.box-folder { 
+  height: 100% ;
+  margin-top: -10%;
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 30px;
+  padding: 50px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background-color: white;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  width: 350px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 20px;
+}
+
+.card-content a {
+  font-size: 1.5rem;
+  color: #333;
+  margin-bottom: 10px;
+  text-decoration: none;
+}
+
+.card-content p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #666;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px rgba(198, 71, 71, 0.15);
+}
+
+.card-content h6 {
+    background-color: rgb(232, 163, 78);
+    margin: 10px ;
+    padding: 8px;
+    width: 30%;
+    box-sizing: border-box;
+    overflow:hidden;
+    border-radius: 15px;
+    color: #ffffff;
+}
+
+.card-content h6:hover {
+    background-color: #cc8711;
+    color: #ffffff;
+}
+
